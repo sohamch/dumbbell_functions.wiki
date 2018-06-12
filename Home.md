@@ -3,7 +3,7 @@ Welcome to the dumbbell_functions wiki!
 Please refer to the module _representations.py_ for reference
 ### Representation of interstitial dumbbells
 <p>Every interstitial dumbbell can be represented in terms of its location in a crystal and an orientation vector associated with it. The python objects that represent interstitial dumbbells in this code have the following `namedtuple` format:</p>
-<p>`dumbbell(i, o, R)`</p>
+<p> `dumbbell(i, o, R)` </p>
 Here `i` is the basis site (in unit cell coordinates) for the working sublattice where the dumbbell is located. `R` is the lattice vector (in lattice coordinates) which points to the unit cell that contains the dumbbell.
 
 ### Representation of solute-dumbbell pairs
