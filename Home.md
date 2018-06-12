@@ -13,6 +13,6 @@ In a similar manner, we can represent solute-dumbbell pairs as:
 
 `SdPair(i_s, R_s, db)`
 
-Here i_s and R_s carry the same meaning as explained above and give the location of the solute. db is the dumbbell object that is paired with the solute. Note that if `i_s=db.i` and `R_s=db.R`, i.e, if the solute and the dumbbell are at the same location, we have a mixed dumbbell.
+Here i_s and R_s carry the same meaning as explained above and give the location of the solute. `db` is the dumbbell object that is paired with the solute. Note that if `i_s=db.i` and `R_s=db.R`, i.e, if the solute and the dumbbell are at the same location, we have a mixed dumbbell.
 
 ### 
