@@ -2,7 +2,7 @@ Welcome to the dumbbell_functions wiki!
 # Representations of states and jumps
 Please refer to the module _representations.py_ for reference
 ### Representation of interstitial dumbbells
-<p>Every interstitial dumbbell can be represented in terms of its location in a crystal and an orientation vector associated with it. The python objects that represent interstitial dumbbells in this code have the following `namedtuple` format:</p>
+Every interstitial dumbbell can be represented in terms of its location in a crystal and an orientation vector associated with it. The python objects that represent interstitial dumbbells in this code have the following `namedtuple` format:
 
 `dumbbell(i, o, R)`
 
